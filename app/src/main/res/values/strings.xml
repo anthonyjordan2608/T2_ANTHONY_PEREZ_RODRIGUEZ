@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">MisFinanzas</string>
+
+    <!-- Registrar Gasto -->
+    <string name="registrar_gasto">Registrar Nuevo Gasto</string>
+    <string name="monto">Monto</string>
+    <string name="descripcion_opcional">Descripción (opcional)</string>
+    <string name="fecha">Fecha</string>
+    <string name="categoria">Categoría</string>
+    <string name="seleccionar_categoria">Seleccionar categoría</string>
+    <string name="guardar_gasto">Guardar Gasto</string>
+    <string name="descripcion_ejemplo">Ej. Café con amigos</string>
+
+    <!-- Mis Gastos -->
+    <string name="mis_gastos">Mis Gastos</string>
+    <string name="esta_semana">Esta semana</string>
+    <string name="filtro_categoria">Categoría</string>
+    <string name="total">Total</string>
+
+    <!-- Mensajes -->
+    <string name="gasto_guardado_exito">✓ Gasto guardado correctamente</string>
+    <string name="gasto_eliminado">🗑️ Gasto eliminado</string>
+    <string name="error_guardar_gasto">Error al guardar el gasto</string>
+    <string name="error_eliminar_gasto">Error al eliminar el gasto</string>
+    <string name="confirmar_eliminar">¿Eliminar este gasto de $%s?</string>
+
+    <!-- Validaciones -->
+    <string name="error_monto_cero">El monto debe ser mayor a 0</string>
+    <string name="error_categoria_vacia">Debe seleccionar una categoría</string>
+</resources>
